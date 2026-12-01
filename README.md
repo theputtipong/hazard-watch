@@ -295,3 +295,11 @@ NASA (`NASA_ATTRIBUTION` in `packages/core/src/nasa.ts`), shown next to each lay
 
 Zone boundaries (`apps/web/public/geo`, rebuilt with `python3 tools/boundaries/build.py`): BMA GIS (Bangkok subdistricts),
 geoBoundaries THA ADM1 (OSM, ODbL) and ADM2 (RTSD/OCHA, CC BY-IGO), OCHA COD-AB names (CC BY-IGO).
+
+## Version history (ประวัติเวอร์ชัน)
+
+Versions live in root `package.json`. **Every code change bumps the version and adds a row at the top of this table.** Semver: bug fix = patch · new/changed behaviour = minor · breaking = major.
+
+| Version | Date | Summary |
+|---|---|---|
+| 0.0.0 | — | Baseline before this table started. Component versions at this point: extension 0.2.1 · web 0.1.0 · mobile 1.0.4+5 (`pubspec.yaml`) · ingest / core / sources / tokens 0.0.0 |
