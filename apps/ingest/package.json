@@ -18,7 +18,7 @@
     "hono": "^4.13.23"
   },
   "devDependencies": {
-    "@cloudflare/workers-types": "^5.20261127.1",
+    "@cloudflare/workers-types": "^5.20261202.1",
     "@types/omggif": "^1.0.5",
     "@types/pngjs": "^6.0.5",
     "jpeg-js": "^0.4.4",
@@ -26,6 +26,6 @@
     "pngjs": "^7.0.0",
     "tsx": "^4.20.0",
     "vitest": "^5.1.2",
-    "wrangler": "^4.168.0"
+    "wrangler": "^4.171.0"
   }
 }
