@@ -11,8 +11,8 @@
     "lint": "turbo run lint"
   },
   "devDependencies": {
-    "turbo": "^2.11.13",
-    "typescript": "^7.0.2"
+    "turbo": "^2.11.17",
+    "typescript": "^7.1.2"
   },
   "pnpm": {
     "overrides": {
