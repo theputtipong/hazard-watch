@@ -10,10 +10,10 @@
   },
   "dependencies": {
     "@hw/core": "workspace:*",
-    "fast-xml-parser": "^5.12.1"
+    "fast-xml-parser": "^5.12.2"
   },
   "devDependencies": {
     "vitest": "^5.1.2",
-    "@types/node": "^26.6.11"
+    "@types/node": "^26.6.12"
   }
 }
